@@ -181,6 +181,7 @@
 | [0441-arranging-coins](https://github.com/arifsheikh007/leetcode/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/arifsheikh007/leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/arifsheikh007/leetcode/tree/master/0877-stone-game) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/arifsheikh007/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/arifsheikh007/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/arifsheikh007/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Matrix
@@ -309,6 +310,7 @@
 | [0206-reverse-linked-list](https://github.com/arifsheikh007/leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/arifsheikh007/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/arifsheikh007/leetcode/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/arifsheikh007/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Minimax
 |  |
 | ------- |
